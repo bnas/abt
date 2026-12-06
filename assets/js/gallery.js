@@ -2,10 +2,13 @@ const aboutToggle = document.querySelector('#about-toggle');
 const about = document.querySelector('#footer');
 const gallery = document.querySelector('#main');
 const dialog = document.querySelector('#video-dialog');
+const stage = document.querySelector('#video-stage');
 const player = document.querySelector('#video-player');
 const title = document.querySelector('#video-title');
 const caption = document.querySelector('#video-caption');
 const directLink = document.querySelector('#video-link');
+const fullscreenButton = document.querySelector('#video-fullscreen');
+const fullscreenStatus = document.querySelector('#video-fullscreen-status');
 
 if (typeof about.showPopover === 'function') {
     about.setAttribute('popover', 'auto');
@@ -16,6 +19,23 @@ if (typeof about.showPopover === 'function') {
 
 if (typeof dialog.showModal === 'function') {
     let opener;
+
+    if (document.fullscreenEnabled && typeof stage.requestFullscreen === 'function') {
+        fullscreenButton.hidden = false;
+        fullscreenButton.addEventListener('click', async () => {
+            fullscreenStatus.textContent = '';
+            try {
+                if (document.fullscreenElement === stage) await document.exitFullscreen();
+                else await stage.requestFullscreen();
+            } catch {
+                fullscreenStatus.textContent = 'Fullscreen is unavailable here. You can open the video in a new tab.';
+            }
+        });
+
+        document.addEventListener('fullscreenchange', () => {
+            fullscreenButton.textContent = document.fullscreenElement === stage ? 'Exit fullscreen' : 'Fullscreen';
+        });
+    }
 
     gallery.addEventListener('click', (event) => {
         const link = event.target.closest('a[data-embed]');
@@ -30,6 +50,7 @@ if (typeof dialog.showModal === 'function') {
         caption.replaceChildren(card.querySelector('template').content.cloneNode(true));
         directLink.href = link.href;
         dialog.dataset.orientation = link.dataset.orientation;
+        fullscreenStatus.textContent = '';
 
         const frame = document.createElement('iframe');
         frame.title = title.textContent;
@@ -42,10 +63,12 @@ if (typeof dialog.showModal === 'function') {
         dialog.showModal();
     });
 
-    dialog.addEventListener('close', () => {
+    dialog.addEventListener('close', async () => {
         if (dialog.open) return;
-        player.replaceChildren();
-        opener?.focus({ preventScroll: true });
+        const link = opener;
         opener = undefined;
+        player.replaceChildren();
+        if (document.fullscreenElement === stage) await document.exitFullscreen().catch(() => {});
+        if (!dialog.open) link?.focus({ preventScroll: true });
     });
 }

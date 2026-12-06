@@ -268,8 +268,22 @@ body:has(#video-dialog[open]) {
 }
 
 .video-header h2 {
+    min-width: 0;
     margin: 0;
     font-size: 1em;
+    overflow-wrap: anywhere;
+}
+
+.video-actions {
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+}
+
+#video-fullscreen {
+    min-height: 2.75em;
+    padding-inline: 0.6em;
+    white-space: nowrap;
 }
 
 .video-header .close-button:focus-visible {
@@ -288,12 +302,28 @@ body:has(#video-dialog[open]) {
     border: 0;
 }
 
+#video-stage:fullscreen {
+    display: flex;
+    flex-direction: column;
+    background: var(--background);
+}
+
+#video-stage:fullscreen #video-player {
+    flex: 1;
+    min-height: 0;
+    aspect-ratio: auto;
+}
+
 .video-description {
     padding: 0.8em 1em 1em;
 }
 
 .video-description p {
     margin: 0 0 0.4em;
+}
+
+#video-fullscreen-status:empty {
+    margin: 0;
 }
 
 @media (max-width: 1680px) {
