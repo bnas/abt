@@ -113,7 +113,7 @@ strong {
     outline-offset: -4px;
 }
 
-#header nav button[aria-expanded="true"] {
+body:has(.panel:popover-open) #about-toggle {
     background: var(--background);
 }
 
