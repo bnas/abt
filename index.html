@@ -1,16 +1,13 @@
-<!DOCTYPE HTML>
-<html xmlns="http://www.w3.org/1999/html">
+<!doctype html>
+<html lang="en">
 <head>
-    <title>ABT</title>
+    <title>Alx Bns Travels</title>
     <meta charset="utf-8"/>
-    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
     <link rel="stylesheet" href="assets/css/main.css"/>
-    <noscript>
-        <link rel="stylesheet" href="assets/css/noscript.css"/>
-    </noscript>
-    <link rel="stylesheet" href="assets/css/glightbox.css"/>
+    <script type="module" src="assets/js/gallery.js"></script>
 </head>
-<body class="is-preload">
+<body>
 
 <!-- Wrapper -->
 <div id="wrapper">
@@ -20,239 +17,183 @@
         <h1><a href="index.html"><strong>Alx Bns</strong> Travels</a></h1>
         <nav>
             <ul>
-                <li><a href="#footer" class="icon solid fa-info-circle">About</a></li>
+                <li>
+                    <a href="#footer" id="about-link">About <span class="info-icon" aria-hidden="true">i</span></a>
+                    <button type="button" id="about-toggle" popovertarget="footer" hidden>About <span class="info-icon" aria-hidden="true">i</span></button>
+                </li>
             </ul>
         </nav>
     </header>
 
     <!-- Main -->
-    <div id="main">
+    <main id="main">
         <article class="thumb">
-            <a href="https://vimeo.com/940431309" class="image glightbox"
-               data-description="<strong>Tamrhakht, Taghazout, Imlil, Marrakesh, Agadir </strong>| feat. Mona, Jasmin, Jaakko, Roman, Kelsea | Feb 24"
-               data-desc-position="bottom"
-               data-type="video"
-               data-effect="fade"><img src="images/posters/Morocco2-640.webp"
+            <a href="https://vimeo.com/940431309" class="image" aria-label="Play Morocco 2"
+               data-embed="https://player.vimeo.com/video/940431309?title=0&amp;byline=0&amp;portrait=0" data-orientation="landscape">
+                <img src="images/posters/Morocco2-640.webp"
                                           srcset="images/posters/Morocco2-320.webp 320w, images/posters/Morocco2-640.webp 640w, images/posters/Morocco2-1280.webp 1280w"
                                           sizes="(max-width: 480px) 100vw, (max-width: 1280px) 50vw, (max-width: 1680px) 33.333vw, 25vw"
-                                          width="3644" height="2050" decoding="async" fetchpriority="high" alt="Morocco 2"/></a>
+                                          width="3644" height="2050" decoding="async" fetchpriority="high" alt=""/>
+            </a>
             <h2>Morocco 2</h2>
+            <template><strong>Tamrhakht, Taghazout, Imlil, Marrakesh, Agadir</strong>| feat. Mona, Jasmin, Jaakko, Roman, Kelsea | Feb 24</template>
         </article>
         <article class="thumb">
-            <a href="https://vimeo.com/899288429" class="image glightbox"
-               data-description="<strong>Amsterdam </strong>| feat. Julie | Oct 23"
-               data-desc-position="bottom"
-               data-type="video"
-               data-effect="fade"><img src="images/posters/Amsterdam-640.webp"
+            <a href="https://vimeo.com/899288429" class="image" aria-label="Play Amsterdam"
+               data-embed="https://player.vimeo.com/video/899288429?title=0&amp;byline=0&amp;portrait=0" data-orientation="landscape">
+                <img src="images/posters/Amsterdam-640.webp"
                                           srcset="images/posters/Amsterdam-320.webp 320w, images/posters/Amsterdam-640.webp 640w, images/posters/Amsterdam-1280.webp 1280w"
                                           sizes="(max-width: 480px) 100vw, (max-width: 1280px) 50vw, (max-width: 1680px) 33.333vw, 25vw"
-                                          width="4032" height="2268" decoding="async" loading="eager" alt="Amsterdam"/></a>
+                                          width="4032" height="2268" decoding="async" loading="eager" alt=""/>
+            </a>
             <h2>Amsterdam</h2>
+            <template><strong>Amsterdam</strong>| feat. Julie | Oct 23</template>
         </article>
         <article class="thumb">
-            <a href="https://vimeo.com/888486516" class="image glightbox"
-               data-description="<strong>Bergen, Odda, Flåm, Oslo </strong>| feat. Will, Mirielle | Oct 23"
-               data-desc-position="bottom"
-               data-type="video"
-               data-effect="fade"><img src="images/posters/Norway-640.webp"
+            <a href="https://vimeo.com/888486516" class="image" aria-label="Play Norway"
+               data-embed="https://player.vimeo.com/video/888486516?title=0&amp;byline=0&amp;portrait=0" data-orientation="landscape">
+                <img src="images/posters/Norway-640.webp"
                                           srcset="images/posters/Norway-320.webp 320w, images/posters/Norway-640.webp 640w"
                                           sizes="(max-width: 480px) 100vw, (max-width: 1280px) 50vw, (max-width: 1680px) 33.333vw, 25vw"
-                                          width="640" height="360" decoding="async" loading="eager" alt="Norway"/></a>
+                                          width="640" height="360" decoding="async" loading="eager" alt=""/>
+            </a>
             <h2>Norway</h2>
+            <template><strong>Bergen, Odda, Flåm, Oslo</strong>| feat. Will, Mirielle | Oct 23</template>
         </article>
         <article class="thumb">
-            <a href="https://vimeo.com/809474168" class="image glightbox"
-               data-description="<strong>Buenos Aires, El Chalten, Calafate </strong>| feat. Will, Fede, Agos, Martin, Cane, Marine | Feb 23"
-               data-desc-position="bottom"
-               data-type="video"
-               data-effect="fade"><img src="images/posters/Argentina-640.webp"
+            <a href="https://vimeo.com/809474168" class="image" aria-label="Play Argentina"
+               data-embed="https://player.vimeo.com/video/809474168?title=0&amp;byline=0&amp;portrait=0" data-orientation="landscape">
+                <img src="images/posters/Argentina-640.webp"
                                           srcset="images/posters/Argentina-320.webp 320w, images/posters/Argentina-640.webp 640w"
                                           sizes="(max-width: 480px) 100vw, (max-width: 1280px) 50vw, (max-width: 1680px) 33.333vw, 25vw"
-                                          width="640" height="360" decoding="async" loading="eager" alt="Argentina"/></a>
+                                          width="640" height="360" decoding="async" loading="eager" alt=""/>
+            </a>
             <h2>Argentina</h2>
+            <template><strong>Buenos Aires, El Chalten, Calafate</strong>| feat. Will, Fede, Agos, Martin, Cane, Marine | Feb 23</template>
         </article>
         <article class="thumb">
-            <a href="https://vimeo.com/822432720" class="image glightbox"
-               data-description="<strong>Glacier, Going-To-The-Sun </strong>| feat. Will | Sep 22"
-               data-desc-position="bottom"
-               data-type="video"
-               data-effect="fade"><img src="images/posters/Montana-640.webp"
+            <a href="https://vimeo.com/822432720" class="image" aria-label="Play Montana"
+               data-embed="https://player.vimeo.com/video/822432720?title=0&amp;byline=0&amp;portrait=0" data-orientation="landscape">
+                <img src="images/posters/Montana-640.webp"
                                           srcset="images/posters/Montana-320.webp 320w, images/posters/Montana-640.webp 640w"
                                           sizes="(max-width: 480px) 100vw, (max-width: 1280px) 50vw, (max-width: 1680px) 33.333vw, 25vw"
-                                          width="640" height="407" decoding="async" loading="lazy" alt="Montana"/></a>
+                                          width="640" height="407" decoding="async" loading="lazy" alt=""/>
+            </a>
             <h2>Montana</h2>
+            <template><strong>Glacier, Going-To-The-Sun</strong>| feat. Will | Sep 22</template>
         </article>
         <article class="thumb">
-            <a href="https://vimeo.com/822431281" class="image glightbox"
-               data-description="<strong>Calgary, Banff, Jasper </strong>| feat. Will, Bao | Sep 22"
-               data-desc-position="bottom"
-               data-type="video"
-               data-effect="fade"><img src="images/posters/Banff-640.webp"
+            <a href="https://vimeo.com/822431281" class="image" aria-label="Play Banff"
+               data-embed="https://player.vimeo.com/video/822431281?title=0&amp;byline=0&amp;portrait=0" data-orientation="landscape">
+                <img src="images/posters/Banff-640.webp"
                                           srcset="images/posters/Banff-320.webp 320w, images/posters/Banff-640.webp 640w"
                                           sizes="(max-width: 480px) 100vw, (max-width: 1280px) 50vw, (max-width: 1680px) 33.333vw, 25vw"
-                                          width="640" height="480" decoding="async" loading="lazy" alt="Banff"/></a>
+                                          width="640" height="480" decoding="async" loading="lazy" alt=""/>
+            </a>
             <h2>Banff</h2>
+            <template><strong>Calgary, Banff, Jasper</strong>| feat. Will, Bao | Sep 22</template>
         </article>
         <article class="thumb">
-            <a href="https://vimeo.com/809486324" class="image glightbox"
-               data-description="<strong>Chefchaouen, Akchour, Tetouan </strong>| feat. Will, Firdeous, Julia | Aug 22"
-               data-desc-position="bottom"
-               data-type="video"
-               data-effect="fade"><img src="images/posters/Morocco-640.webp"
+            <a href="https://vimeo.com/809486324" class="image" aria-label="Play Morocco"
+               data-embed="https://player.vimeo.com/video/809486324?title=0&amp;byline=0&amp;portrait=0" data-orientation="landscape">
+                <img src="images/posters/Morocco-640.webp"
                                           srcset="images/posters/Morocco-320.webp 320w, images/posters/Morocco-640.webp 640w"
                                           sizes="(max-width: 480px) 100vw, (max-width: 1280px) 50vw, (max-width: 1680px) 33.333vw, 25vw"
-                                          width="640" height="480" decoding="async" loading="lazy" alt="Morocco"/></a>
+                                          width="640" height="480" decoding="async" loading="lazy" alt=""/>
+            </a>
             <h2>Morocco</h2>
+            <template><strong>Chefchaouen, Akchour, Tetouan</strong>| feat. Will, Firdeous, Julia | Aug 22</template>
         </article>
         <article class="thumb">
-            <a href="https://vimeo.com/846535911" class="image glightbox"
-               data-description="<strong>Ibiza </strong>| feat. Fede, Will, Sarah | Aug 22"
-               data-desc-position="bottom"
-               data-type="video"
-               data-effect="fade"><img src="images/posters/Ibiza-640.webp"
+            <a href="https://vimeo.com/846535911" class="image" aria-label="Play Ibiza"
+               data-embed="https://player.vimeo.com/video/846535911?title=0&amp;byline=0&amp;portrait=0" data-orientation="landscape">
+                <img src="images/posters/Ibiza-640.webp"
                                           srcset="images/posters/Ibiza-320.webp 320w, images/posters/Ibiza-640.webp 640w"
                                           sizes="(max-width: 480px) 100vw, (max-width: 1280px) 50vw, (max-width: 1680px) 33.333vw, 25vw"
-                                          width="640" height="480" decoding="async" loading="lazy" alt="Ibiza"/></a>
+                                          width="640" height="480" decoding="async" loading="lazy" alt=""/>
+            </a>
             <h2>Ibiza</h2>
+            <template><strong>Ibiza</strong>| feat. Fede, Will, Sarah | Aug 22</template>
         </article>
         <article class="thumb">
-            <a href="https://vimeo.com/846599060" class="image glightbox-vertical"
-               data-description="<strong>Milano </strong>| feat. Julie | Jan 23"
-               data-desc-position="bottom"
-               data-type="video"
-               data-effect="fade"><img src="images/posters/Milano-640.webp"
+            <a href="https://vimeo.com/846599060" class="image" aria-label="Play Milano"
+               data-embed="https://player.vimeo.com/video/846599060?title=0&amp;byline=0&amp;portrait=0" data-orientation="portrait">
+                <img src="images/posters/Milano-640.webp"
                                           srcset="images/posters/Milano-320.webp 320w, images/posters/Milano-640.webp 640w, images/posters/Milano-1280.webp 1280w"
                                           sizes="(max-width: 480px) 100vw, (max-width: 1280px) 50vw, (max-width: 1680px) 33.333vw, 25vw"
-                                          width="2862" height="1604" decoding="async" loading="lazy" alt="Milano"/></a>
+                                          width="2862" height="1604" decoding="async" loading="lazy" alt=""/>
+            </a>
             <h2>Milano</h2>
+            <template><strong>Milano</strong>| feat. Julie | Jan 23</template>
         </article>
         <article class="thumb">
-            <a href="https://vimeo.com/871011095" class="image glightbox-vertical"
-               data-description="<strong>Oporto </strong>| feat. Julie, Nasser | Jun 22"
-               data-desc-position="bottom"
-               data-type="video"
-               data-effect="fade"><img src="images/posters/Oporto-640.webp"
+            <a href="https://vimeo.com/871011095" class="image" aria-label="Play Oporto"
+               data-embed="https://player.vimeo.com/video/871011095?title=0&amp;byline=0&amp;portrait=0" data-orientation="portrait">
+                <img src="images/posters/Oporto-640.webp"
                                           srcset="images/posters/Oporto-320.webp 320w, images/posters/Oporto-640.webp 640w"
                                           sizes="(max-width: 480px) 100vw, (max-width: 1280px) 50vw, (max-width: 1680px) 33.333vw, 25vw"
-                                          width="640" height="480" decoding="async" loading="lazy" alt="Oporto"/></a>
+                                          width="640" height="480" decoding="async" loading="lazy" alt=""/>
+            </a>
             <h2>Oporto</h2>
+            <template><strong>Oporto</strong>| feat. Julie, Nasser | Jun 22</template>
         </article>
         <article class="thumb">
-            <a href="https://vimeo.com/887779497" class="image glightbox"
-               data-description="<strong>Caldetes, Arenys </strong>| feat. Fede, Will | Jul 22"
-               data-desc-position="bottom"
-               data-type="video"
-               data-effect="fade"><img src="images/posters/Caldetes_alt-640.webp"
+            <a href="https://vimeo.com/887779497" class="image" aria-label="Play Caldetes"
+               data-embed="https://player.vimeo.com/video/887779497?title=0&amp;byline=0&amp;portrait=0" data-orientation="landscape">
+                <img src="images/posters/Caldetes_alt-640.webp"
                                           srcset="images/posters/Caldetes_alt-320.webp 320w, images/posters/Caldetes_alt-640.webp 640w"
                                           sizes="(max-width: 480px) 100vw, (max-width: 1280px) 50vw, (max-width: 1680px) 33.333vw, 25vw"
-                                          width="640" height="386" decoding="async" loading="lazy" alt="Caldetes"/></a>
+                                          width="640" height="386" decoding="async" loading="lazy" alt=""/>
+            </a>
             <h2>Caldetes</h2>
+            <template><strong>Caldetes, Arenys</strong>| feat. Fede, Will | Jul 22</template>
         </article>
         <article class="thumb">
-            <a href="https://vimeo.com/871059857" class="image glightbox"
-               data-description="<strong>Palafrugell, Tossa de Mar </strong>| feat. Fede, Will | Jun 22"
-               data-desc-position="bottom"
-               data-type="video"
-               data-effect="fade"><img src="images/posters/Costa_Brava-640.webp"
+            <a href="https://vimeo.com/871059857" class="image" aria-label="Play Costa Brava"
+               data-embed="https://player.vimeo.com/video/871059857?title=0&amp;byline=0&amp;portrait=0" data-orientation="landscape">
+                <img src="images/posters/Costa_Brava-640.webp"
                                           srcset="images/posters/Costa_Brava-320.webp 320w, images/posters/Costa_Brava-640.webp 640w"
                                           sizes="(max-width: 480px) 100vw, (max-width: 1280px) 50vw, (max-width: 1680px) 33.333vw, 25vw"
-                                          width="640" height="480" decoding="async" loading="lazy" alt="Costa Brava"/></a>
+                                          width="640" height="480" decoding="async" loading="lazy" alt=""/>
+            </a>
             <h2>Costa Brava</h2>
+            <template><strong>Palafrugell, Tossa de Mar</strong>| feat. Fede, Will | Jun 22</template>
         </article>
-    </div>
+    </main>
 
-    <!-- Footer -->
-    <footer id="footer" class="panel">
-        <div class="inner split">
-            <div>
-                <section>
-                    <h2>Hello</h2>
-                    <p style="margin-bottom: 0.8em">Just wanted to share videos of my trips with friends and family.</p>
-                    </br>
-                </section>
-                <section>
-                    <h2>Tools</h2>
-                    <ul>
-                        <li>Videos: iMovie</li>
-                        <li>Design: HTML5 UP</li>
-                        <li>Box/Player: Glightbox/Plyr</li>
-                        <li>Hosting: GitHub/Vimeo</li>
-                    </ul>
-                </section>
-                <p class="copyright">
-                    &copy; 2022-2023 <a href="https://github.com/bnas/abt" target="_blank">bnas</a>.
-                </p>
-            </div>
+    <footer id="footer" class="panel" aria-labelledby="about-title">
+        <button type="button" class="close-button panel-close" id="about-close"
+                popovertarget="footer" popovertargetaction="hide" aria-label="Close About" autofocus hidden>&times;</button>
+        <div class="about-inner">
+            <section>
+                <h2 id="about-title">Hello</h2>
+                <p>Just wanted to share videos of my trips with friends and family.</p>
+            </section>
+            <section>
+                <h2>Tools</h2>
+                <ul>
+                    <li>Videos: iMovie</li>
+                    <li>Design: Multiverse by <a href="https://html5up.net">HTML5 UP</a></li>
+                    <li>Site hosting: GitHub</li>
+                </ul>
+            </section>
+            <p class="copyright">&copy; 2022-2023 <a href="https://github.com/bnas/abt">bnas</a>.</p>
         </div>
     </footer>
-
 </div>
 
-<!-- Scripts -->
-<script src="assets/js/jquery.min.js"></script>
-<script src="assets/js/browser.min.js"></script>
-<script src="assets/js/breakpoints.min.js"></script>
-<script src="assets/js/util.js"></script>
-<script src="assets/js/main.js"></script>
-<script src="https://cdn.jsdelivr.net/gh/mcstudios/glightbox/dist/js/glightbox.min.js"></script>
-<script type="text/javascript">
-    const glightbox = GLightbox({
-        skin: 'dark',
-        draggable: false,
-        zoomable: false,
-        touchNavigation: false,
-        touchFollowAxis: false,
-        keyboardNavigation: false,
-        loop: false,
-        autoplayVideos: false,
-        moreLength: 0,
-        closeOnOutsideClick: false,
-        plyr: {
-            config: {
-                ratio: '16:9',
-                hideControls: true,
-                settings: ["quality"],
-                vimeo: {
-                    byline: false,
-                    portrait: false,
-                    title: false,
-                    speed: false,
-                    transparent: true,
-                    controls: false,
-                    // playsinline: true
-                },
-            }
-        }
-    });
-    const glightboxVertical = GLightbox({
-        selector: '.glightbox-vertical',
-        skin: 'dark',
-        draggable: false,
-        zoomable: false,
-        touchNavigation: false,
-        touchFollowAxis: false,
-        keyboardNavigation: false,
-        loop: false,
-        autoplayVideos: false,
-        moreLength: 0,
-        closeOnOutsideClick: false,
-        plyr: {
-            config: {
-                ratio: '9:16',
-                hideControls: true,
-                settings: ["quality"],
-                vimeo: {
-                    byline: false,
-                    portrait: false,
-                    title: false,
-                    speed: false,
-                    transparent: true,
-                    controls: false,
-                    // playsinline: true
-                },
-            }
-        }
-    });
-</script>
+<dialog id="video-dialog" aria-labelledby="video-title">
+    <div class="video-header">
+        <h2 id="video-title"></h2>
+        <form method="dialog">
+            <button type="submit" class="close-button" aria-label="Close video" autofocus>&times;</button>
+        </form>
+    </div>
+    <div id="video-player"></div>
+    <div class="video-description">
+        <p id="video-caption"></p>
+        <a id="video-link">Open video directly</a>
+    </div>
+</dialog>
 </body>
 </html>
