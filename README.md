@@ -20,4 +20,4 @@ Start with Morocco 2 (landscape) and Milano (portrait). Upload the original expo
 { "provider": "mux", "id": "PLAYBACK_ID" }
 ```
 
-Regenerate and test playback, captions if available, fullscreen, and the direct video link from the deployed site. Move the other entries once both layouts work. Keep local copies of the original exports.
+Regenerate and test playback, captions if available, and the player's fullscreen control from the deployed site. Move the other entries once both layouts work. Keep local copies of the original exports.

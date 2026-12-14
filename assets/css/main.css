@@ -239,13 +239,21 @@ body:has(.panel:popover-open) #main {
 
 #video-dialog {
     --ratio: 1.77778;
-    width: min(94vw, 72rem, max(12rem, (100dvh - 10rem) * var(--ratio)));
-    max-height: calc(100dvh - 2rem);
-    padding: 0;
-    border: 1px solid #424549;
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    max-height: none;
+    padding: max(4.25rem, calc(env(safe-area-inset-top) + 3.5rem)) 0.75rem 1rem;
+    margin: 0;
+    inset: 0;
+    border: 0;
     color: var(--text);
-    background: var(--background);
-    overscroll-behavior: contain;
+    background: transparent;
+}
+
+#video-dialog[open] {
+    display: grid;
+    place-items: center;
 }
 
 #video-dialog[data-orientation="portrait"] {
@@ -253,41 +261,36 @@ body:has(.panel:popover-open) #main {
 }
 
 #video-dialog::backdrop {
-    background: rgb(0 0 0 / 88%);
+    background: rgb(0 0 0 / 92%);
+}
+
+#video-dialog[open],
+#video-dialog[open]::backdrop {
+    animation: video-fade-in 0.5s ease;
+}
+
+@keyframes video-fade-in {
+    from { opacity: 0; }
 }
 
 body:has(#video-dialog[open]) {
     overflow: hidden;
 }
 
-.video-header {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding-inline: 1em 0.4em;
+.video-close {
+    position: fixed;
+    top: max(0.75rem, env(safe-area-inset-top));
+    right: max(0.75rem, env(safe-area-inset-right));
+    z-index: 1;
+    color: #fff;
 }
 
-.video-header h2 {
-    min-width: 0;
-    margin: 0;
-    font-size: 1em;
-    overflow-wrap: anywhere;
-}
-
-.video-actions {
-    display: flex;
-    flex-shrink: 0;
-    align-items: center;
-}
-
-#video-fullscreen {
-    min-height: 2.75em;
-    padding-inline: 0.6em;
-    white-space: nowrap;
-}
-
-.video-header .close-button:focus-visible {
-    outline-offset: -4px;
+.video-content {
+    width: min(100%, 60rem, max(10rem, (100dvh - 9rem) * var(--ratio)));
+    max-height: 100%;
+    overflow: auto;
+    overscroll-behavior: contain;
+    background: var(--background);
 }
 
 #video-player {
@@ -302,28 +305,9 @@ body:has(#video-dialog[open]) {
     border: 0;
 }
 
-#video-stage:fullscreen {
-    display: flex;
-    flex-direction: column;
-    background: var(--background);
-}
-
-#video-stage:fullscreen #video-player {
-    flex: 1;
-    min-height: 0;
-    aspect-ratio: auto;
-}
-
-.video-description {
-    padding: 0.8em 1em 1em;
-}
-
-.video-description p {
-    margin: 0 0 0.4em;
-}
-
-#video-fullscreen-status:empty {
+#video-caption {
     margin: 0;
+    padding: 22px 20px;
 }
 
 @media (max-width: 1680px) {
@@ -364,5 +348,7 @@ body:has(#video-dialog[open]) {
 
 @media (prefers-reduced-motion: reduce) {
     #main { transition: none; }
-    .panel:popover-open { animation: none; }
+    .panel:popover-open,
+    #video-dialog[open],
+    #video-dialog[open]::backdrop { animation: none; }
 }

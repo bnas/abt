@@ -196,23 +196,13 @@
     </footer>
 </div>
 
-<dialog id="video-dialog" aria-labelledby="video-title">
-    <div id="video-stage">
-        <div class="video-header">
-            <h2 id="video-title"></h2>
-            <div class="video-actions">
-                <button type="button" id="video-fullscreen" hidden>Fullscreen</button>
-                <form method="dialog">
-                    <button type="submit" class="close-button" aria-label="Close video" autofocus>&times;</button>
-                </form>
-            </div>
-        </div>
+<dialog id="video-dialog" aria-describedby="video-caption">
+    <form method="dialog" class="video-close">
+        <button type="submit" class="close-button" aria-label="Close video" autofocus>&times;</button>
+    </form>
+    <div class="video-content">
         <div id="video-player"></div>
-    </div>
-    <div class="video-description">
         <p id="video-caption"></p>
-        <p id="video-fullscreen-status" role="status"></p>
-        <a id="video-link" target="_blank" rel="noopener">Open video in a new tab</a>
     </div>
 </dialog>
 </body>
